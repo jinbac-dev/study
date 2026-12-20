@@ -1,0 +1,207 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>OPIc AL · 130문장 집중 훈련</title><style>
+:root{color-scheme:light;--ink:#172637;--muted:#64748b;--line:#dce4ed;--blue:#2458ac;--bg:#f3f6fa}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,sans-serif}main{max-width:720px;margin:auto;padding:18px 16px 70px}header{padding:12px 0 18px}h1{font-size:25px;letter-spacing:-1px;margin:4px 0}h2{font-size:19px;margin:0 0 12px}p{margin:8px 0}.eyebrow{font-size:12px;font-weight:800;letter-spacing:1.5px;color:var(--blue)}.muted,small{color:var(--muted);font-size:13px}.panel{background:white;border:1px solid var(--line);border-radius:17px;padding:18px;margin:12px 0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}.stats b{display:block;font-size:24px}.bar{height:8px;border-radius:9px;background:#e7edf5;overflow:hidden;margin:12px 0}.bar i{display:block;height:100%;background:var(--blue)}button,select,textarea,input{font:inherit}button,select{min-height:46px;border:1px solid var(--line);border-radius:10px;background:white;color:var(--ink);padding:10px 12px}button{cursor:pointer;font-weight:650;touch-action:manipulation}button:active{transform:scale(.98)}button.primary{background:var(--blue);color:white;border-color:var(--blue)}button.good{color:#08734b;border-color:#97d5bc}button.bad{color:#b23c3c;border-color:#e8b9b9}button:disabled{opacity:.5}nav{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}nav button{font-size:14px;padding:10px 4px}nav button.active{background:#e6eefc;border-color:var(--blue);color:var(--blue)}.row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1}select{width:100%;margin:5px 0}.prompt{font-size:23px;font-weight:650;line-height:1.45;overflow-wrap:anywhere;margin:20px 0}.answer{background:#f0f5fd;border-radius:12px;padding:14px;margin:12px 0;white-space:pre-wrap}.english{font-size:22px;font-weight:600}.tag{font-size:12px;font-weight:700;color:var(--blue)}.options{display:grid;gap:9px}.options button{text-align:left;font-weight:500}.options .correct{background:#e2f5eb;border-color:#239060}.options .wrong{background:#fce8e8;border-color:#d76b6b}textarea,input[type=text]{width:100%;padding:12px;border:1px solid #bac8db;border-radius:10px;background:white;color:var(--ink);font-size:16px}textarea{min-height:105px;resize:vertical}details{margin:12px 0}summary{cursor:pointer;font-weight:700}.entry{padding:12px 0;border-top:1px solid var(--line)}.entry strong{display:block}.hidden{display:none!important}.notice{font-size:13px;color:#7c5014;background:#fff4dc;padding:10px;border-radius:8px}.check{display:block;padding:5px 0}.check input{width:18px;height:18px;vertical-align:middle}footer{text-align:center;color:var(--muted);font-size:12px;margin-top:22px}button.full{width:100%;margin:6px 0}.sectionlabel{font-size:13px;color:var(--muted);font-weight:700} @media(max-width:370px){main{padding:12px 10px} .panel{padding:13px}.prompt{font-size:20px}nav button{font-size:12px}}
+</style></head><body><main><header><div class="eyebrow">OPIc AL INTENSIVE · D-6</div><h1>130문장 집중 트레이너</h1><p class="muted">학습 → 회상 → 문법 교정 → 실전 응용</p></header><div class="panel"><div class="stats"><div><b id="known">0</b><small>암기 완료 / 130</small></div><div><b id="missed">0</b><small>복습 필요</small></div><div><b id="attempts">0</b><small>테스트 채점</small></div></div><div class="bar"><i id="progress"></i></div><div id="storageNotice" class="notice hidden">이 브라우저에서는 저장이 제한되어 새로 열면 진도가 초기화될 수 있습니다.</div></div><nav id="nav"></nav><div class="panel"><label class="sectionlabel" for="scope">학습 범위</label><select id="scope"></select><div class="row"><button id="shuffle">순서 섞기</button><button id="restart">처음부터</button></div></div><section id="work" class="panel"></section><footer>오프라인 학습용 · AI 음성 채점 미포함 · 진도는 이 브라우저에 저장</footer></main><script>
+const raw=`I used to ~, but now I ~.|예전에는 ~했지만 지금은 ~한다.
+Whenever I have some free time, I ~.|시간이 날 때마다 ~한다.
+The main reason is that ~.|주된 이유는 ~이다.
+What I like most about it is that ~.|가장 마음에 드는 점은 ~이다.
+It was much better than I expected.|예상했던 것보다 훨씬 좋았다.
+I didn't know what to do at first.|처음에는 어떻게 해야 할지 몰랐다.
+I've never experienced anything like that before.|그런 경험은 이전에 해본 적이 없다.
+Things have changed a lot over the years.|지난 몇 년간 많은 것이 바뀌었다.
+Compared to the past, people are more interested in ~.|과거에 비해 사람들은 ~에 더 관심이 많다.
+We were supposed to ~, but something came up.|우리는 ~하기로 했지만 무슨 일이 생겼다.
+These days, I try to ~.|요즘 나는 ~하려고 노력한다.
+I tend to ~.|나는 ~하는 편이다.
+I usually spend my time ~ing.|나는 주로 ~하면서 시간을 보낸다.
+It depends on the situation.|상황에 따라 다르다.
+It has become a part of my daily life.|내 일상의 일부가 되었다.
+Whenever I feel stressed, I ~.|스트레스를 받을 때마다 ~한다.
+It helps me organize my thoughts.|생각을 정리하는 데 도움이 된다.
+It makes me feel better.|기분이 좋아진다.
+It helps me stay healthy.|건강을 유지하는 데 도움이 된다.
+I can't imagine my life without it.|그것 없는 삶은 상상할 수 없다.
+It's close to my home.|우리 집에서 가깝다.
+It's only a five-minute walk from my home.|집에서 걸어서 5분 거리이다.
+It's easy to get there.|그곳에 가기 쉽다.
+There are many things to do there.|그곳에는 할 것이 많다.
+It's a great place to relax.|휴식하기에 좋은 장소이다.
+I really like the atmosphere.|나는 그 분위기가 정말 좋다.
+It's usually crowded on weekends.|주말에는 보통 붐빈다.
+It's not as crowded as it used to be.|예전만큼 붐비지 않는다.
+I go there whenever I have time.|시간이 날 때마다 그곳에 간다.
+That's why I go there so often.|그래서 그곳에 자주 간다.
+Back in the day, I used to ~.|예전에 나는 ~하곤 했다.
+I didn't have much time to ~.|~할 시간이 별로 없었다.
+But things are different now.|하지만 지금은 상황이 다르다.
+I don't do that as often as I used to.|예전만큼 자주 하지 않는다.
+I've become more interested in ~.|~에 더 관심을 갖게 되었다.
+I'm more concerned about my health now.|지금은 건강에 더 신경 쓴다.
+At first, it was a little difficult.|처음에는 조금 어려웠다.
+But I got used to it.|하지만 그것에 익숙해졌다.
+It's much easier than it used to be.|예전보다 훨씬 쉽다.
+I think it's a positive change.|긍정적인 변화라고 생각한다.
+I still remember that day.|아직도 그날을 기억한다.
+It happened a few years ago.|몇 년 전에 일어난 일이다.
+I went there with my family.|가족과 함께 그곳에 갔다.
+I was really looking forward to it.|정말 기대하고 있었다.
+Everything was going well at first.|처음에는 모든 것이 잘 진행되고 있었다.
+I didn't expect that at all.|전혀 예상하지 못했다.
+I was so surprised.|정말 놀랐다.
+Luckily, everything worked out.|다행히 모든 일이 잘 해결되었다.
+In the end, everything was fine.|결국 모든 것이 괜찮았다.
+I'll never forget that experience.|그 경험을 절대 잊지 못할 것이다.
+Something unexpected happened.|예상치 못한 일이 일어났다.
+I was on my way home.|집에 가는 중이었다.
+I realized that I had left my wallet at home.|지갑을 집에 두고 왔다는 것을 깨달았다.
+I tried to figure out what to do.|어떻게 해야 할지 알아보려고 했다.
+I had no choice but to ~.|~할 수밖에 없었다.
+I asked someone for help.|누군가에게 도움을 요청했다.
+I ended up staying home.|결국 집에 머물렀다.
+I was under the weather.|몸 상태가 좋지 않았다.
+I couldn't make it.|참석하지 못했다.
+Since then, I've been more careful.|그 이후로 더 조심하고 있다.
+Personally, I prefer ~.|개인적으로 나는 ~을 선호한다.
+I'm not really into ~.|나는 ~에 별로 관심이 없다.
+I'm a big fan of ~.|나는 ~을 매우 좋아한다.
+I'm really into ~ these days.|요즘 ~에 푹 빠져 있다.
+I would say ~.|나는 ~라고 말하고 싶다.
+For me, ~ is really important.|나에게 ~은 정말 중요하다.
+One of the reasons is that ~.|이유 중 하나는 ~이다.
+The best part is that ~.|가장 좋은 점은 ~이다.
+The only downside is that ~.|유일한 단점은 ~이다.
+That's why I prefer it.|그래서 그것을 더 선호한다.
+Thanks to technology, things have changed a lot.|기술 덕분에 많은 것이 바뀌었다.
+Almost everyone has a smartphone these days.|요즘 거의 모든 사람이 스마트폰을 가지고 있다.
+I can do almost everything online.|거의 모든 것을 온라인으로 할 수 있다.
+I can do it anytime, anywhere I want.|원하는 시간과 장소에서 할 수 있다.
+It saves me a lot of time.|많은 시간을 절약해 준다.
+It's much easier and more convenient now.|지금은 훨씬 쉽고 편리하다.
+More and more people are interested in ~.|점점 더 많은 사람이 ~에 관심을 갖고 있다.
+There are both advantages and disadvantages.|장점과 단점이 모두 있다.
+It can be a serious problem.|심각한 문제가 될 수 있다.
+I think we need to be more careful about it.|그것에 대해 더 조심할 필요가 있다고 생각한다.
+I'm calling to ask about ~.|~에 대해 문의하려고 전화했다.
+I'd like to know more about it.|그것에 대해 더 알고 싶다.
+Could you tell me how much it costs?|가격이 얼마인지 알려주시겠어요?
+Do I need to make a reservation?|예약해야 하나요?
+Is there anything I need to know?|제가 알아야 할 것이 있나요?
+I'm afraid I have a problem.|죄송하지만 문제가 생겼어요.
+Something came up.|갑자기 일이 생겼어요.
+Is it possible to change the date?|날짜를 변경할 수 있을까요?
+Is there any other option?|다른 방법이 있을까요?
+That would be great. Thank you so much.|그러면 정말 좋겠네요. 정말 감사합니다.
+I live in an apartment.|아파트에 산다.
+I live on the second floor.|2층에 산다.
+I work out at the gym.|헬스장에서 운동한다.
+I go to the park.|공원에 간다.
+I usually get home at seven.|보통 7시에 집에 도착한다.
+I went there with my family.|가족과 그곳에 갔다.
+I stayed there for three days.|그곳에서 3일간 머물렀다.
+I'm interested in music.|음악에 관심이 있다.
+I listen to music.|음악을 듣는다.
+I usually exercise on weekends.|주말에 주로 운동한다.
+I usually go there.|평소 그곳에 간다.
+I went there last weekend.|지난 주말 그곳에 갔다.
+I was walking in the park.|공원에서 걷고 있었다.
+I used to go there often.|예전에 그곳에 자주 갔다.
+I have been there many times.|그곳에 여러 번 가봤다.
+I have lived here for ten years.|이곳에서 10년째 살고 있다.
+Things have changed a lot.|많은 것이 바뀌었다.
+I didn't have much time.|시간이 별로 없었다.
+I didn't know about it.|그것에 대해 몰랐다.
+I'm going to visit the place again.|그 장소에 다시 방문할 예정이다.
+There is a park near my home.|집 근처에 공원이 하나 있다.
+I often go to the park.|나는 그 공원에 자주 간다.
+I live in an apartment.|아파트에 산다.
+I have a favorite coffee shop.|좋아하는 카페가 하나 있다.
+I had a great time.|즐거운 시간을 보냈다.
+I had an amazing experience.|놀라운 경험을 했다.
+I usually drink coffee.|주로 커피를 마신다.
+I really like music.|음악을 정말 좋아한다.
+I usually stay at home.|보통 집에 머무른다.
+I go to the gym after work.|퇴근 후 헬스장에 간다.
+There is a park near my home.|집 근처에 공원이 하나 있다.
+There are three parks near my home.|집 근처에 공원이 세 개 있다.
+Many people enjoy walking.|많은 사람이 걷기를 즐긴다.
+Everyone has a smartphone.|모든 사람이 스마트폰을 가지고 있다.
+One of my favorite places is the park.|좋아하는 장소 중 하나는 공원이다.
+I have many good memories.|좋은 추억이 많다.
+I need some information.|정보가 좀 필요하다.
+I don't have much time.|시간이 별로 없다.
+I have a lot of things to do.|할 일이 많다.
+Technology makes our lives easier.|기술은 우리 삶을 편하게 만든다.`;
+const names=['핵심 만능 표현','일상생활 및 루틴','장소 묘사','과거와 현재 비교','과거 경험','문제 발생 및 해결','취향 및 의견','기술·사회 이슈','롤플레이','전치사','시제','관사','단수·복수'];const cards=raw.split('\n').map((s,i)=>{let [en,ko]=s.split('|');return {id:i+1,en,ko,set:Math.floor(i/10)+1}});
+const grammarRaw=`91|I live on an apartment.|I live in an apartment.|전치사|건물 내부에 거주: in
+92|I live in the second floor.|I live on the second floor.|전치사|층수: on
+93|I work out to the gym.|I work out at the gym.|전치사|활동 장소: at
+94|I go at the park.|I go to the park.|전치사|이동 목적지: to
+95|I get to home at seven.|I get home at seven.|전치사|home이 방향 부사일 때 to 생략
+96|I went there for my family.|I went there with my family.|전치사|동행: with (가족과 함께)
+97|I stayed there during three days.|I stayed there for three days.|전치사|기간의 길이: for
+98|I'm interested about music.|I'm interested in music.|전치사|be interested in
+99|I listen music.|I listen to music.|전치사|listen to
+100|I exercise in weekends.|I exercise on weekends.|전치사|미국식: on weekends
+101|I usually went there.|I usually go there.|시제|현재의 반복 습관: 현재형
+102|I have been there last weekend.|I went there last weekend.|시제|명시된 과거 시점: 과거형
+103|I was walk in the park.|I was walking in the park.|시제|과거진행: was + ing
+104|I used to went there often.|I used to go there often.|시제|used to + 동사원형
+105|I have went there many times.|I have been there many times.|시제|경험: have been to/there
+106|I live here since ten years ago.|I have lived here for ten years.|시제|과거부터 현재까지: 현재완료 + for
+107|Things have change a lot.|Things have changed a lot.|시제|have + 과거분사
+108|I didn't had much time.|I didn't have much time.|시제|didn't + 동사원형
+109|I didn't knew about it.|I didn't know about it.|시제|didn't + 동사원형
+110|I'm going to visited the place again.|I'm going to visit the place again.|시제|be going to + 동사원형
+111|There is park near my home.|There is a park near my home.|관사|처음 소개하는 가산 단수: a
+112|I often go to park near my home.|I often go to the park near my home.|관사|특정 공원: the
+113|I live in a apartment.|I live in an apartment.|관사|모음 소리 앞: an
+114|I have favorite coffee shop.|I have a favorite coffee shop.|관사|가산 단수: a
+115|I had great time.|I had a great time.|관사|have a great time
+116|I had a amazing experience.|I had an amazing experience.|관사|모음 소리 앞: an
+117|I usually drink a coffee every day.|I usually drink coffee every day.|관사|커피 일반: 무관사 (a coffee는 한 잔이라는 뜻으로도 가능)
+118|I really like the music.|I really like music.|관사|음악 일반: 무관사 (특정 음악이면 the 가능)
+119|I usually stay at the home.|I usually stay at home.|관사|at home 고정 표현
+120|I go to gym after work.|I go to the gym after work.|관사|go to the gym
+121|There are a park near my home.|There is a park near my home.|단수·복수|단수 주어: is
+122|There is three parks near my home.|There are three parks near my home.|단수·복수|복수 주어: are
+123|Many people enjoys walking.|Many people enjoy walking.|단수·복수|people은 복수: enjoy
+124|Everyone have a smartphone.|Everyone has a smartphone.|단수·복수|everyone은 단수 취급
+125|One of my favorite place is the park.|One of my favorite places is the park.|단수·복수|one of + 복수명사 + 단수동사
+126|I have many good memory.|I have many good memories.|단수·복수|many + 복수명사
+127|I need some informations.|I need some information.|단수·복수|information은 불가산
+128|I don't have many time.|I don't have much time.|단수·복수|불가산 time: much
+129|I have a lot of thing to do.|I have a lot of things to do.|단수·복수|여러 가지 일: things
+130|Technology make our lives easier.|Technology makes our lives easier.|단수·복수|단수 주어: makes`;
+const grammar=grammarRaw.split('\n').map(s=>{let [id,bad,en,cat,why]=s.split('|');return {id:+id,bad,en,cat,why}});
+const apps=[
+['집 묘사','Describe your home. What do you like most about it?','집의 구조와 좋아하는 점을 설명하세요.','91,92,4,21','I live in an apartment in Jamsil. I live on the second floor. There are three bedrooms in my apartment. What I like most about it is that it is close to the park.'],
+['공원 묘사','Tell me about a park you often visit.','위치, 분위기, 활동을 말하세요.','22,24,25,26','There is a park near my home. It is only a five-minute walk from my home. There are many things to do there. I really like the atmosphere. It is a great place to relax.'],
+['운동 루틴','What do you usually do to stay healthy?','현재 습관, 장소, 이유를 말하세요.','11,93,19,100','These days, I try to work out every day. I usually work out at the gym. I exercise on weekends, too. It helps me stay healthy and makes me feel better.'],
+['음악 취향','What kind of music do you like and when do you listen to it?','취향과 루틴을 말하세요.','98,99,16,118','I am interested in music. I usually listen to music on my way home. Whenever I feel stressed, I listen to my favorite songs. It helps me relax.'],
+['운동 변화','How have your exercise habits changed over the years?','과거와 현재를 비교하세요.','31,32,36,38','Back in the day, I used to exercise only on weekends. I did not have much time to work out. But things are different now. I am more concerned about my health now. At first, it was a little difficult, but I got used to it.'],
+['휴가 경험','Tell me about a memorable trip you took.','언제, 누구와, 무엇을 했는지 과거형으로 말하세요.','41,43,97,50','I still remember that day. I went to Jeju with my family. We stayed there for three days. We walked along the beach and had a great time. I will never forget that experience.'],
+['예상치 못한 사건','Tell me about a time something unexpected happened.','문제, 대응, 결과를 말하세요.','51,53,54,49','Something unexpected happened. I realized that I had left my wallet at home. I tried to figure out what to do. I asked my family for help. In the end, everything was fine.'],
+['카페 문의','Call a coffee shop and ask three questions about it.','영업시간, 가격, 예약을 질문하세요.','81,83,84,85','Hi, I am calling to ask about your coffee shop. What time do you open? Could you tell me how much a latte costs? Do I need to make a reservation? Thank you so much.'],
+['예약 변경','You cannot attend an event. Call and suggest alternatives.','문제 설명과 대안 2개를 말하세요.','86,87,88,89','Hi, I am afraid I have a problem. Something came up, so I cannot make it. Is it possible to change the date? If not, can I give my ticket to a friend? Thank you for your help.'],
+['기술 변화','How has technology changed your daily life?','과거와 현재, 장단점을 설명하세요.','71,73,75,78','Thanks to technology, things have changed a lot. I can do almost everything online. It saves me a lot of time. However, there are both advantages and disadvantages. I think we need to be more careful about how we use technology.'],
+['환경 문제','What environmental issue concerns people these days?','문제와 해결책을 말하세요.','77,79,80,123','More and more people are interested in the environment. Plastic waste can be a serious problem. Many people try to use reusable bags. I think we need to be more careful about it.'],
+['카페 비교','Compare coffee shops today with those in the past.','변화, 편리함, 자신의 선호를 말하세요.','8,9,76,61','Things have changed a lot over the years. Compared to the past, people can order drinks more easily. It is much more convenient now. Personally, I prefer quiet coffee shops because I can relax there.'],
+['집 휴가','What do you usually do when you spend your vacation at home?','활동, 이유, 느낌을 말하세요.','13,17,18,119','I usually stay at home during my vacation. I spend my time watching movies and listening to music. It helps me organize my thoughts. I feel much better after a few days at home.']
+];
+const $=id=>document.getElementById(id), key='opic-al-trainer-v1';let state={ratings:{},attempts:0,correct:0};try{let s=localStorage.getItem(key);if(s)state={...state,...JSON.parse(s)};localStorage.setItem(key,JSON.stringify(state))}catch(e){$('storageNotice').classList.remove('hidden')}
+const modes=[['learn','문장 학습'],['recall','한→영 암기'],['meaning','뜻 테스트'],['type','영작 테스트'],['grammar','문법 교정'],['apply','실전 응용'],['wrong','오답 복습'],['list','전체 문장'],['plan','학습 계획']];let mode='learn',scope='all',queue=[],pos=0,shown=false,checked=false,selected=-1,choiceList=[],timer=null,seconds=0;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch(e){$('storageNotice').classList.remove('hidden')}stats()};function stats(){let vals=Object.values(state.ratings);let n=vals.filter(x=>x==='known').length;$('known').textContent=n;$('missed').textContent=vals.filter(x=>x==='missed').length;$('attempts').textContent=state.attempts;$('progress').style.width=(n/130*100)+'%'}
+function stopTimer(){if(timer)clearInterval(timer);timer=null}function resetCard(){stopTimer();shown=false;checked=false;selected=-1;choiceList=[];seconds=0}function build(shuffle=false){let pool=cards.filter(c=>scope==='all'||String(c.set)===scope);if(mode==='wrong')pool=pool.filter(c=>state.ratings[c.id]==='missed');if(mode==='grammar')pool=grammar.filter(c=>scope==='all'||String(Math.ceil(c.id/10))===scope);if(mode==='apply')pool=apps.map((a,i)=>({id:i,a}));queue=shuffle?mix(pool):pool;pos=0;resetCard();render()}
+function setMode(m){mode=m;scope='all';$('scope').value='all';build();document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.mode===m))}function rate(ok,id,count=true){state.ratings[id]=ok?'known':'missed';if(count){state.attempts++;if(ok)state.correct++}save();next()}
+function next(){pos++;resetCard();render()}function prev(){if(pos>0){pos--;resetCard();render()}}function speak(t){if(!('speechSynthesis'in window)){alert('이 브라우저는 음성 읽기를 지원하지 않습니다.');return}try{speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t.replace(/~/g,' ... '));u.lang='en-US';u.rate=.86;speechSynthesis.speak(u)}catch(e){alert('음성 읽기를 실행할 수 없습니다.')}}
+function normalize(s){return s.toLowerCase().replace(/[’‘]/g,"'").replace(/\b(i'm|it's|that's|don't|didn't|can't|couldn't|i've|i'll|i'd|we're|there's)\b/g,m=>({"i'm":"i am","it's":"it is","that's":"that is","don't":"do not","didn't":"did not","can't":"cannot","couldn't":"could not","i've":"i have","i'll":"i will","i'd":"i would","we're":"we are","there's":"there is"}[m])).replace(/[^a-z0-9\s]/g,' ').replace(/\s+/g,' ').trim()}
+function buttons(id){return `<div class="row"><button class="bad" id="fail">아직 어려움 ×</button><button class="good" id="pass">암기 완료 ✓</button></div>`}function wireRate(id,count=true){$('fail').onclick=()=>rate(false,id,count);$('pass').onclick=()=>rate(true,id,count)}function head(c){return `<div class="row"><div class="tag">${mode==='grammar'?esc(c.cat):'SET '+c.set+' · '+esc(names[c.set-1])} · #${c.id}</div><div style="text-align:right" class="muted">${pos+1} / ${queue.length}</div></div>`}function bottom(){return `<div class="row" style="margin-top:16px"><button id="back" ${pos===0?'disabled':''}>이전</button><button id="skip">다음 →</button></div>`}function wireBottom(){$('back').onclick=prev;$('skip').onclick=next}
+function render(){let w=$('work');if(mode==='plan'){w.innerHTML=`<h2>6일 집중 계획</h2><p class="muted">12/20~25 · 기존 90개 + 문법 40개</p><div class="entry"><strong>일요일 · 학습 재가동 (3시간)</strong>60분 전체 문장 복습 · 30분 오답 · 20분 문법 · 50분 응용 · 20분 재복습</div><div class="entry"><strong>월요일 · 시제</strong>SET 4, 5, 11 + 과거 경험 답변</div><div class="entry"><strong>화요일 · 전치사·관사</strong>SET 2, 3, 10, 12 + 장소/루틴</div><div class="entry"><strong>수요일 · 롤플레이</strong>SET 6, 9, 13 + 문제 해결</div><div class="entry"><strong>목요일 · 돌발 및 비교</strong>SET 7, 8 + 사회 이슈</div><div class="entry"><strong>금요일 · 최종 점검</strong>오답 중심 복습 + 실전 모의 응용</div><p class="muted">평일 3시간: 문장 20분, 문법 30분, 주제 답변 50분, 랜덤 답변 40분, 교정 30분, 복습 10분.</p><button class="full" id="export">진도 백업 다운로드</button><label class="sectionlabel">진도 백업 복원</label><input type="file" id="import" accept="application/json,.json"><button class="full bad" id="wipe">학습 기록 초기화</button>`;$('export').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(state)],{type:'application/json'}));a.download='opic_progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};$('import').onchange=async e=>{try{let s=JSON.parse(await e.target.files[0].text());if(!s.ratings||typeof s.ratings!=='object'||!Number.isFinite(s.attempts))throw Error();state={ratings:Object.fromEntries(Object.entries(s.ratings).filter(([k,v])=>+k>=1&&+k<=130&&['known','missed'].includes(v))),attempts:Math.max(0,s.attempts),correct:Math.max(0,Number(s.correct)||0)};save();alert('복원 완료')}catch(e){alert('유효한 백업 파일이 아닙니다.')}};$('wipe').onclick=()=>{if(confirm('모든 암기 및 테스트 기록을 삭제할까요?')){state={ratings:{},attempts:0,correct:0};save()}};return}
+if(mode==='list'){w.innerHTML=`<h2>전체 문장 목록</h2><input id="search" type="text" placeholder="영어 또는 한국어 검색"><div id="entries"></div>`;function entries(){let q=$('search').value.toLowerCase();$('entries').innerHTML=queue.filter(c=>(c.en+' '+c.ko).toLowerCase().includes(q)).map(c=>`<div class="entry"><small>#${c.id} · SET ${c.set} ${state.ratings[c.id]==='known'?'✓':state.ratings[c.id]==='missed'?'· 복습 필요':''}</small><strong>${esc(c.en)}</strong><span>${esc(c.ko)}</span></div>`).join('')||'<p>검색 결과가 없습니다.</p>'}$('search').oninput=entries;entries();return}
+if(pos>=queue.length){w.innerHTML=`<h2>${queue.length?'이번 세트 완료!':'학습할 문장이 없습니다.'}</h2><p>${queue.length?'다른 세트를 선택하거나 순서를 섞어 다시 연습하세요.':mode==='wrong'?'아직 복습 표시된 문장이 없습니다.':'문법은 SET 10~13 또는 전체 범위를 선택하세요.'}</p><div class="row"><button id="again">다시 학습</button><button class="primary" id="review">오답 복습</button></div>`;$('again').onclick=()=>build(true);$('review').onclick=()=>setMode('wrong');return}
+let c=queue[pos];if(mode==='apply'){let [topic,q,ko,ids,sample]=c.a;let hints=ids.split(',').map(id=>cards[+id-1].en);w.innerHTML=`<div class="tag">실전 응용 · ${pos+1}/${queue.length} · ${esc(topic)}</div><div class="prompt">${esc(q)}</div><p>${esc(ko)}</p><div class="row"><button id="readq">질문 듣기</button><button id="timer">90초 발화 시작</button></div><p id="clock" class="muted">목표 60~90초 · 먼저 소리 내어 답하세요.</p><details><summary>만능 문장 힌트 보기</summary>${hints.map(h=>`<p>${esc(h)}</p>`).join('')}</details><textarea id="own" placeholder="선택: 답변을 직접 입력하거나 키보드 음성입력으로 받아쓰기"></textarea><button id="sample" class="primary full">예시 답변 및 자가 점검</button><div id="appfeedback" class="hidden"><div class="answer">${esc(sample)}</div><button id="reads" class="full">예시 답변 듣기</button><p><strong>자가 점검 (AI 자동 교정 아님)</strong></p>${['전치사: 장소·이동·시간 표현이 정확한가?','시제: 현재와 과거를 구분했는가?','관사: 가산 단수 앞에 a/an/the가 있는가?','단수·복수: 명사와 동사가 일치하는가?','내용: 질문에 답하고 경험·이유를 설명했는가?'].map(s=>`<label class="check"><input type="checkbox"> ${s}</label>`).join('')}</div>${bottom()}`;$('readq').onclick=()=>speak(q);$('timer').onclick=()=>{stopTimer();seconds=90;$('clock').textContent='남은 시간 90초';timer=setInterval(()=>{seconds--;$('clock').textContent=seconds?'남은 시간 '+seconds+'초':'시간 종료 · 답변을 마무리하세요.';if(!seconds)stopTimer()},1000)};$('sample').onclick=()=>{$('appfeedback').classList.remove('hidden');stopTimer()};$('reads').onclick=()=>speak(sample);wireBottom();return}
+if(mode==='meaning'){if(!choiceList.length){let others=mix(cards.filter(x=>x.ko!==c.ko)).filter((x,i,a)=>a.findIndex(y=>y.ko===x.ko)===i).slice(0,3).map(x=>x.ko);choiceList=mix([c.ko,...others])}w.innerHTML=head(c)+`<div class="prompt">${esc(c.en)}</div><button id="audio" class="full">영어 듣기</button><p class="muted">알맞은 뜻을 선택하세요.</p><div class="options">${choiceList.map((t,i)=>`<button data-choice="${i}" ${checked?'disabled':''} class="${checked?(t===c.ko?'correct':i===selected?'wrong':''):''}">${esc(t)}</button>`).join('')}</div>${checked?`<div class="answer">${choiceList[selected]===c.ko?'정답입니다.':'정답: '+esc(c.ko)}</div><button id="continue" class="primary full">다음 문제</button>`:''}${bottom()}`;$('audio').onclick=()=>speak(c.en);document.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{selected=+b.dataset.choice;checked=true;let ok=choiceList[selected]===c.ko;state.attempts++;if(ok)state.correct++;else state.ratings[c.id]='missed';save();render()});if(checked)$('continue').onclick=next;wireBottom();return}
+if(mode==='type'||mode==='grammar'){let g=mode==='grammar';w.innerHTML=head(c)+`<p class="muted">${g?'다음 문장을 의도에 맞게 고쳐 쓰세요.':'한국어를 보고 영어 문장을 입력하세요. ~는 빈칸 기호로 그대로 입력하거나 스스로 완성하세요.'}</p><div class="prompt">${esc(g?c.bad:c.ko)}</div>${g?`<p class="muted">의도: ${esc(cards[c.id-1].ko)}</p>`:''}<textarea id="typed" placeholder="영어로 입력"></textarea><button id="checkanswer" class="primary full">정답 비교</button><div id="result" class="hidden"></div>${bottom()}`;$('checkanswer').onclick=()=>{let t=$('typed').value.trim();if(!t){alert('먼저 답변을 입력하세요.');return}let same=normalize(t)===normalize(c.en);$('result').classList.remove('hidden');$('result').innerHTML=`<div class="answer"><strong>${same?'기준 문장과 일치합니다.':'기준 문장과 비교해 보세요.'}</strong><p>${esc(c.en)}</p>${g?`<p>${esc(c.why)}</p>`:''}<small>다른 자연스러운 답도 가능하므로 직접 판단하세요. 구두점·대소문자·일부 축약형은 무시합니다.</small></div><button id="audio" class="full">정답 듣기</button>${buttons(c.id)}`;$('audio').onclick=()=>speak(c.en);wireRate(c.id);$('checkanswer').disabled=true};wireBottom();return}
+let recall=mode==='recall'||mode==='wrong';w.innerHTML=head(c)+`<div class="prompt">${esc(recall?c.ko:c.en)}</div>${!recall?`<p>${esc(c.ko)}</p><button id="audio" class="full">영어 듣기</button>`:''}${recall&&!shown?'<p class="muted">3초 안에 영어로 말해 보세요.</p><button id="reveal" class="primary full">영어 정답 보기</button>':`${recall?`<div class="answer english">${esc(c.en)}</div><button id="audio" class="full">영어 듣기</button>`:''}${buttons(c.id)}`}${bottom()}`;if($('audio'))$('audio').onclick=()=>speak(c.en);if($('reveal'))$('reveal').onclick=()=>{shown=true;render()};if($('pass'))wireRate(c.id,recall);wireBottom()}
+$('nav').innerHTML=modes.map(([m,label])=>`<button data-mode="${m}">${label}</button>`).join('');document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>setMode(b.dataset.mode));$('scope').innerHTML='<option value="all">전체 130문장</option>'+names.map((n,i)=>`<option value="${i+1}">SET ${i+1} · ${n} (${i*10+1}~${i*10+10})</option>`).join('');$('scope').onchange=()=>{scope=$('scope').value;build()};$('shuffle').onclick=()=>build(true);$('restart').onclick=()=>build();stats();setMode('learn');
+</script></body></html>
